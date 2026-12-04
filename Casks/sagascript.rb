@@ -2,8 +2,8 @@
 
 # https://github.com/Magnus-Gille/sagascript/releases
 cask 'sagascript' do
-  version '1.4.8'
-  sha256 '9d37b0fda37f73bcc01d35bdeef26c78d0d37f46f01365bf388a2afebf6d4a44'
+  version '1.4.9'
+  sha256 'fd8cd395fa1b4c2a568b8a795b261c3ef38735fc6f4100697ad1abea072af27e'
 
   url "https://github.com/Magnus-Gille/sagascript/releases/download/v#{version}/Sagascript.dmg"
   name 'Sagascript App'
